@@ -1,0 +1,34 @@
+F 4,112,73
+C 52,134,235
+
+
+SO ./textures/pixel2.png
+WE ./textures/pixel3.png
+
+
+EA ./textures/pixel4.png
+NO ./textures/pixel1.png
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        111
+        1N1
+        111
+     111

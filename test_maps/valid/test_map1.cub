@@ -1,0 +1,27 @@
+
+F           4,112,73
+C 52,134,255
+
+
+
+
+
+NO ./textures//brick_n.png
+SO ./textures//brick_s.png
+
+WE ./textures//brick_w.png
+EA ./textures//brick_e.png
+
+
+
+
+
+
+
+            111
+            1N1
+            111
+            1111
+
+
+

@@ -1,0 +1,17 @@
+NO ./textures//brick_n.png
+SO ./textures//brick_s.png
+WE ./textures//brick_w.png
+EA ./textures//brick_e.png
+
+F 220,100,0
+C 225,30,0
+
+
+
+11111
+1N001
+11111
+11111
+
+
+
